@@ -1,0 +1,16 @@
+body{
+    background-color: #2F3234;
+}
+#content{
+    color: #F9FBF7;
+}
+
+button:first-child{
+    background-color: #34912A;
+}
+button:nth-child(2){
+    background-color: #F9FBF7;
+}
+button:last-child{
+    background-color: #B40614;
+}
